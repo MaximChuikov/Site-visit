@@ -4,13 +4,32 @@
   box-sizing: border-box;
 }
 
-html,
-body {
+/* Подложка при горизонтальном «резиновом» скролле на телефоне — не белая страница UA. */
+$canvas-bg: #1a0a2e;
+$canvas-gradient: linear-gradient(135deg, #2b0b3a, #5a1a5a, #1a0a2e);
+
+html {
   margin: 0;
   min-height: 100%;
+  min-height: 100dvh;
+  background-color: $canvas-bg;
+  background-image: $canvas-gradient;
+  background-repeat: no-repeat;
+  background-size: cover;
+  overscroll-behavior-x: none;
+  overflow-x: clip;
 }
 
 body {
+  margin: 0;
+  min-height: 100%;
+  min-height: 100dvh;
+  background-color: $canvas-bg;
+  background-image: $canvas-gradient;
+  background-repeat: no-repeat;
+  background-size: cover;
+  overscroll-behavior-x: none;
+  overflow-x: clip;
   font-family:
     system-ui,
     -apple-system,
@@ -26,6 +45,7 @@ body {
 
 #root {
   min-height: 100dvh;
+  overflow-x: clip;
 }
 
 a {

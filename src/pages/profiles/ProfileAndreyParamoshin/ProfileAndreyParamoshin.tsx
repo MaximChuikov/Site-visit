@@ -4,14 +4,17 @@ import photo from './andrey.jpg';
 
 const profile: Profile = {
   fullName: 'Андрей Парамошин',
-  tagline: 'Фотограф событий и портрет · Москва',
+  tagline: `
+    Ремонт агрегатов грузовиков и спецтехники 🚚.
+    В душе — теннисист и пивовар 🍺 🎾.
+    Организатор TENNIS BEER CUP: турнир по теннису с призами от собственной пивоварни.
+    Увлекаюсь теннисом и создаю сообщество вокруг него.
+`,
   photoSrc: photo,
   socials: [
-    { platform: 'telegram', url: 'https://t.me/' },
-    { platform: 'instagram', url: 'https://instagram.com/example_demo' },
-    { platform: 'max', url: 'https://max.ru/example_demo' },
-    { platform: 'vk', url: 'https://vk.com/example_demo' },
-    { platform: 'website', url: 'https://example-demo.com' },
+    { platform: 'telegram', url: 'https://t.me/ParamoshinAV' },
+    { platform: 'max', url: 'https://max.ru/ParamoshinAV' },
+    { platform: 'vk', url: 'https://vk.com/ParamoshinAV' },
   ],
 };
 

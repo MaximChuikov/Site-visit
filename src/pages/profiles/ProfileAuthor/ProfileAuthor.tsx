@@ -10,7 +10,10 @@ import photo from './author.jpg';
  */
 const profile: Profile = {
   fullName: 'Чуйков Максим',
-  tagline: 'IT-специалист, веб-разработчик\nХудожественное, инженерное\n3D-моделирование и 3D печать',
+  tagline: `
+  IT-специалист, веб-разработчик с опытом 3 года 💻
+  Художественное, инженерное
+  моделирование и 3D печать 📐🖨️`,
   photoSrc: photo,
   socials: [
     { platform: 'avito', url: 'https://vk.com/away.php?to=https%3A%2F%2Fwww.avito.ru%2Fchelyabinsk%2Fpredlozheniya_uslug%2Fkrupnoseriynaya_3d_pechat_modelirovanie_8000770924%3Futm_campaign%3Dnative%26utm_medium%3Ditem_page_ios%26utm_source%3Dsoc_sharing_seller&utf=1' },
