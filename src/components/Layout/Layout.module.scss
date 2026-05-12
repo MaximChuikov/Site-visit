@@ -1,0 +1,15 @@
+.shell {
+  min-height: 100dvh;
+  margin: 0;
+  padding: clamp(16px, 5vw, 28px) clamp(16px, 6vw, 32px) 40px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #2b0b3a, #5a1a5a, #1a0a2e);
+  background-attachment: fixed;
+  color: #f0f0f0;
+}
+
+.inner {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+}
